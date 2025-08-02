@@ -1,7 +1,9 @@
 # 🛠️ Setup Instructions
 Add your information to the .env file in the backend folder.
 This should include your API keys, model settings, and any other required variables.
+###guide 
 
+https://www.youtube.com/watch?v=CVkpsWpM3c0
 ## Go to the backend folder:
 cd backend
 
